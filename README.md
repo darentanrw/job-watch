@@ -7,13 +7,13 @@ A Next.js 14 app that displays internship roles from [SimplifyJobs/Summer2026-In
 1. **Clone and install**
 
    ```bash
-   npm install
+   pnpm install
    ```
 
 2. **Run the app**
 
    ```bash
-   npm run dev
+   pnpm dev
    ```
 
    Open [http://localhost:3000](http://localhost:3000). On first load, the app fetches and caches data from GitHub.
